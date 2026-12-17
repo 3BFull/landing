@@ -5,7 +5,9 @@ a{color:var(--acc)}
 .wrap{max-width:860px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid var(--line)}
 header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding-top:18px;padding-bottom:18px}
-.brand{font-weight:700;font-size:1.1rem;color:var(--ink);text-decoration:none}
+.brand{font-weight:700;font-size:1.1rem;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:12px}
+.brand img{display:block}
+.brand span{margin-left:-6px}
 .brand span{color:var(--acc)}
 nav a{color:var(--ink);text-decoration:none;margin-left:20px;font-size:.95rem}
 nav a:first-child{margin-left:0}
